@@ -2,6 +2,8 @@
 
 A Microsoft Dynamics 365 Business Central AL extension that adds a customer follow-up role, an assisted setup guide, and contextual guidance to the Customer List.
 
+Based on the [Microsoft Learn: Customize the interface and implement onboarding exercise](https://learn.microsoft.com/en-gb/training/modules/customize-interface-implement-onboarding/exercise).
+
 ## Features
 
 - Adds the **Customer Follow-up** profile, based on the Business Manager Role Center.
@@ -62,4 +64,4 @@ The setup wizard stores the reminder interval and active-customer preference. Th
 
 ## License
 
-No license information is specified in the project manifest. Contact the project owner for licensing and usage terms.
+This project is licensed under the MIT License. See [LICENSE](./LICENSE) for details.
